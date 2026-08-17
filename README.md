@@ -1,0 +1,2 @@
+# PipTrader
+Trading Bot
